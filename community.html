@@ -1,0 +1,51 @@
+<html>
+<head>
+<title>COMMUNITY FEEDBACK PORTAL</title>
+<style>
+h2{
+color:blue;
+font-size:50px;
+}
+.yellow{
+color:red;
+font-size:50px;
+}
+</style>
+</head>
+<body>
+<h2>Members details</h2>
+<form>
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+<label>phone</label>
+<input type="number" placeholder="Enter your phone number" required>
+<label>Feedback</label>
+<input type"text" placeholder="Enter your feedback" required> 
+</form>
+<p class="yellow">THE DETAILS ARE COLLECTED</p>
+<h1>Form validation using javascript</h2>
+<form onsubmit="validation()">
+<input id="uname" type="text" placeholder="enter your name">
+<input id="cmt" type="text" placeholder="enter the comments">
+<input id="phn" type="number" placeholder="enter your phone number">
+<input type="submit">
+</form>
+<script>
+function validation()
+{
+let name=document.getElementById("uname").value;
+let comment=document.getElementById("cmt").value;
+let phone=document.getElementById("phn").value;
+if(name==""||cmt==""||phone==""){
+alert("please fill all the fields");
+return false;
+}
+else if(phone!=10)
+{
+alert("please enter the valid phone number");
+return false;
+}
+}
+</script>
+</body>
+</html>
